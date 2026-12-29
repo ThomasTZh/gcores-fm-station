@@ -122,6 +122,6 @@ The parent Custom Radio station mod by kunaiss provides the station host and the
 
 ## Licenses
 
-The original relay code, tests, and documentation in this repository are licensed under the GNU General Public License, version 3 or any later version [3]. See [`LICENSE`](LICENSE).
+Copyright (C) 2026 ThomasTZh. The original files in this repository are `README.md`, `THIRD_PARTY.md`, `.gitignore`, `examples/parent-stream-entry.txt`, `relay/README.md`, `relay/relay.py`, and `relay/tests/test_relay.py`. They are licensed under the GNU General Public License, version 3 or any later version [3]. See [`LICENSE`](LICENSE).
 
 The parent Custom Radio station mod is a separate project under GPL-3.0-or-later and is not included here. GCores FM programs, names, and artwork are not included and remain the property of GCores. Third-party attribution is recorded in [`THIRD_PARTY.md`](THIRD_PARTY.md).

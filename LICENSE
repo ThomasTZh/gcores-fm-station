@@ -1,9 +1,3 @@
-Copyright (C) 2026 ThomasTZh
-
-The original files in this repository are README.md, THIRD_PARTY.md, .gitignore, examples/parent-stream-entry.txt, relay/README.md, relay/relay.py, and relay/tests/test_relay.py. They are licensed under the GNU General Public License, version 3 or (at your option) any later version.
-
-The license text follows.
-
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
